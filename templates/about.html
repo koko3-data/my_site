@@ -1,0 +1,62 @@
+<link rel="stylesheet" type="text/css" href="{{ url_for('static', filename='css/general.css') }}">
+{% extends "index_base.html" %}
+
+{% block title %}About Me{% endblock %}
+
+{% block content %}
+<section class="about-section">
+
+    <header class="about-header">
+        <h2>About Me</h2>
+        <p class="subtitle">Junior Software Developer | Finance & Automation Background</p>
+    </header>
+
+    <div class="about-content">
+
+        <p>
+            Hello, I’m <strong>Omolola Owonikoko</strong>, a junior software developer with a strong foundation
+            in Python, SQL, HTML, and CSS, and over seven years of professional experience in finance,
+             risk, and data-driven environments.
+        </p>
+
+        <p>
+            After intensive hands-on learning and mentorship in software development, I transitioned
+            into building practical applications — from Flask-based web systems to object-oriented
+            Python tools — with a strong focus on clean code, usability, and real-world business logic.
+        </p>
+
+        <p>
+            My background in global banking institutions allows me to approach development with a
+            structured, analytical mindset, ensuring accuracy, scalability, and maintainability.
+            I am currently seeking a <strong>Junior Software Developer</strong> or
+            <strong>Finance-Tech / Applied AI</strong> role where I can continue to grow while delivering value.
+        </p>
+
+        <div class="about-highlights">
+            <ul>
+                <li><strong>Core Stack:</strong> Python, Flask, MySQL, HTML, CSS, Git</li>
+                <li><strong>Strengths:</strong> OOP, automation, backend logic, data systems</li>
+                <li><strong>Open to:</strong> Junior Developer, FinTech, Applied AI roles</li>
+                <li><strong>Professional Background:</strong> 7+ years in finance, risk, data analysis</li>
+                <li><strong>Learning Focus:</strong> Clean code, real-world applications, user-centric design</li>
+                <li>
+                    <strong>Fun Fact:</strong>I love a good comedy movie(Brooklyn Nine-Nine is a favourite),enjoy spending time with family,
+                        and appreciate cozy indoor rainy days.
+                        <p>
+                            I’m also intentionally building a daily reading habit — one chapter every morning.
+                        At the moment, I’m reading <em>“The 7 Habits of Highly Effective People”</em> by Stephen Covey.
+                        </p>
+                        <p>
+                        Long-term, I hope to retire with a fulfilled heart, knowing I’ve made a positive impact
+                        in the lives of others.
+                        </p>
+            </ul>
+
+        <div class="about-actions">
+            <a href="/projects" class="button">View Projects</a>
+            <a href="/cv" class="button secondary">Download CV</a>
+        </div>
+
+    </div>
+</section>
+{% endblock %}
